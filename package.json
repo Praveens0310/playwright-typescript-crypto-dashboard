@@ -1,0 +1,18 @@
+{
+  "name": "playwright-typescript-crypto-dashboard",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript test-automation suite (Page Object Model) for the live Crypto Market Tracker dashboard",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "Praveen Saxena",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
